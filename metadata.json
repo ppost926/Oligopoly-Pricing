@@ -1,0 +1,8 @@
+{
+  "name": "Remix Equilibrium: Firm Supply \u0026 Output Simulator",
+  "description": "An interactive microeconomics simulation game for college students exploring how firms optimize output through the five determinants of supply: expectations, number of competitors, technology, taxes \u0026 subsidies, and resource costs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
